@@ -1,0 +1,12 @@
+# 学習者が生成するノート(各自のもの。learners/README.md は残す)
+learners/*_notes.md
+
+# OS / エディタ
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# ローカルサーバのログ等
+*.log
